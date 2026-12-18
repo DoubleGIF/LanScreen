@@ -1,0 +1,11 @@
+# Gradle / Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/captures/
+*.iml
+
+# Go 编译产物（LanScreenHost.exe 需要保留，这里只忽略中间文件）
+host-win/*.test
